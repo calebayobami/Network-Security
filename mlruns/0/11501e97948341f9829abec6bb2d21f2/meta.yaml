@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/gbemi/Documents/ml predictions/python/network security/mlruns/0/11501e97948341f9829abec6bb2d21f2/artifacts
+end_time: 1796920129988
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 11501e97948341f9829abec6bb2d21f2
+run_name: chill-yak-591
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796920102489
+status: 3
+tags: []
+user_id: gbemi

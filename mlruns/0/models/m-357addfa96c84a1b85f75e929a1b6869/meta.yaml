@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/gbemi/Documents/ml predictions/python/network security/mlruns/0/models/m-357addfa96c84a1b85f75e929a1b6869/artifacts
+creation_timestamp: 1796919213166
+experiment_id: '0'
+last_updated_timestamp: 1796919223743
+model_id: m-357addfa96c84a1b85f75e929a1b6869
+model_type: null
+name: model
+source_run_id: f9fba2b164324a4ab4ca80e1ac3501d8
+status: 2
+status_message: null

@@ -1,0 +1,24 @@
+artifact_path: file:C:/Users/gbemi/Documents/ml predictions/python/network security/mlruns/0/models/m-e08d9c9163c44e12a5bcf6a448417caf/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-e08d9c9163c44e12a5bcf6a448417caf
+model_size_bytes: 31232209
+model_uuid: m-e08d9c9163c44e12a5bcf6a448417caf
+prompts: null
+run_id: ae072dff894d492fa33c63d522d0b384
+utc_time_created: '2026-12-10 16:28:50.772775'

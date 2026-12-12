@@ -1,0 +1,16 @@
+python-dotenv
+pandas
+numpy
+jinja2
+scipy
+certifi
+pymongo[srv]
+scikit-learn
+mlflow
+pyaml
+fastapi
+uvicorn
+python-multipart
+
+
+##-e .

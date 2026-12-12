@@ -1,0 +1,38 @@
+[ 2026-12-10 16:15:39,715 ] 42 root - INFO - Start data Ingestion
+[ 2026-12-10 16:16:17,736 ] 65 root - INFO - Performed train test split on the dataframe
+[ 2026-12-10 16:16:17,737 ] 67 root - INFO - Exited split_data_as_train_test method of Data_Ingestion class
+[ 2026-12-10 16:16:17,738 ] 75 root - INFO - Exporting train and test file path.
+[ 2026-12-10 16:16:17,885 ] 84 root - INFO - Exported train and test file path.
+[ 2026-12-10 16:16:17,886 ] 45 root - INFO - Data Ingestion completed and artifact: DataIngestionArtifact(trained_file_path='Artifacts\\12_10_2026_16_15_07\\data_ingestion\\ingested\\train.csv', test_file_path='Artifacts\\12_10_2026_16_15_07\\data_ingestion\\ingested\\test.csv')
+[ 2026-12-10 16:16:17,916 ] 55 root - INFO - Initiate the data Validation
+[ 2026-12-10 16:16:18,032 ] 32 root - INFO - Required number of columns:31
+[ 2026-12-10 16:16:18,033 ] 33 root - INFO - Data frame has columns:31
+[ 2026-12-10 16:16:18,033 ] 32 root - INFO - Required number of columns:31
+[ 2026-12-10 16:16:18,033 ] 33 root - INFO - Data frame has columns:31
+[ 2026-12-10 16:16:18,477 ] 63 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[ 2026-12-10 16:16:18,477 ] 65 root - INFO - Starting data transformation
+[ 2026-12-10 16:16:18,524 ] 48 root - INFO - Entered get_data_trnasformer_object method of Trnasformation class
+[ 2026-12-10 16:16:18,525 ] 53 root - INFO - Initialise KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[ 2026-12-10 16:16:18,663 ] 46 root - INFO - Entered the save_object method of MainUtils class
+[ 2026-12-10 16:16:18,668 ] 50 root - INFO - Exited the save_object method of MainUtils class
+[ 2026-12-10 16:16:18,669 ] 46 root - INFO - Entered the save_object method of MainUtils class
+[ 2026-12-10 16:16:18,675 ] 50 root - INFO - Exited the save_object method of MainUtils class
+[ 2026-12-10 16:26:06,934 ] 42 root - INFO - Start data Ingestion
+[ 2026-12-10 16:26:35,803 ] 65 root - INFO - Performed train test split on the dataframe
+[ 2026-12-10 16:26:35,803 ] 67 root - INFO - Exited split_data_as_train_test method of Data_Ingestion class
+[ 2026-12-10 16:26:35,805 ] 75 root - INFO - Exporting train and test file path.
+[ 2026-12-10 16:26:35,941 ] 84 root - INFO - Exported train and test file path.
+[ 2026-12-10 16:26:35,942 ] 45 root - INFO - Data Ingestion completed and artifact: DataIngestionArtifact(trained_file_path='Artifacts\\12_10_2026_16_15_07\\data_ingestion\\ingested\\train.csv', test_file_path='Artifacts\\12_10_2026_16_15_07\\data_ingestion\\ingested\\test.csv')
+[ 2026-12-10 16:26:35,960 ] 55 root - INFO - Initiate the data Validation
+[ 2026-12-10 16:26:36,083 ] 32 root - INFO - Required number of columns:31
+[ 2026-12-10 16:26:36,083 ] 33 root - INFO - Data frame has columns:31
+[ 2026-12-10 16:26:36,084 ] 32 root - INFO - Required number of columns:31
+[ 2026-12-10 16:26:36,084 ] 33 root - INFO - Data frame has columns:31
+[ 2026-12-10 16:26:36,499 ] 63 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[ 2026-12-10 16:26:36,499 ] 65 root - INFO - Starting data transformation
+[ 2026-12-10 16:26:36,543 ] 48 root - INFO - Entered get_data_trnasformer_object method of Trnasformation class
+[ 2026-12-10 16:26:36,543 ] 53 root - INFO - Initialise KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}
+[ 2026-12-10 16:26:36,583 ] 46 root - INFO - Entered the save_object method of MainUtils class
+[ 2026-12-10 16:26:36,589 ] 50 root - INFO - Exited the save_object method of MainUtils class
+[ 2026-12-10 16:26:36,589 ] 46 root - INFO - Entered the save_object method of MainUtils class
+[ 2026-12-10 16:26:36,595 ] 50 root - INFO - Exited the save_object method of MainUtils class

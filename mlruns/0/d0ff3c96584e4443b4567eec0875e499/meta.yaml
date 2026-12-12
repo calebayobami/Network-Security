@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/gbemi/Documents/ml predictions/python/network security/mlruns/0/d0ff3c96584e4443b4567eec0875e499/artifacts
+end_time: 1796919018284
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d0ff3c96584e4443b4567eec0875e499
+run_name: welcoming-tern-824
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796918984420
+status: 4
+tags: []
+user_id: gbemi

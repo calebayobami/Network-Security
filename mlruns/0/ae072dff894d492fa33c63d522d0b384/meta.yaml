@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/gbemi/Documents/ml predictions/python/network security/mlruns/0/ae072dff894d492fa33c63d522d0b384/artifacts
+end_time: 1796920151529
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ae072dff894d492fa33c63d522d0b384
+run_name: traveling-whale-355
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796920130344
+status: 3
+tags: []
+user_id: gbemi
